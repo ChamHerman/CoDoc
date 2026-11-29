@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/github/explore/main/topics/documentation/documentation.png" width="100" alt="CoDoc Logo" />
+  <img src="docs/assets/codoc-logo.png" width="160" alt="CoDoc Logo" />
 
   <br />
 
@@ -41,13 +41,6 @@ Technical documentation routinely drifts out of sync as codebases evolve. Even d
 ---
 
 ## 🎬 Interactive Demonstration Walkthrough
-
-<div align="center">
-  <a href="docs/DEMO_STORYBOARD.md">
-    <img src="docs/assets/demo-preview.svg" alt="CoDoc End-to-End Walkthrough Demonstration" width="100%" />
-  </a>
-  <p><em>Click the showcase banner above to read the complete 5-act scene-by-scene demo script, audio screenplay, and visual storyboard.</em></p>
-</div>
 
 | Scene / Act | Timeline | Key Workflow Demonstrated | CI/PR Outcome |
 | :--- | :---: | :--- | :--- |

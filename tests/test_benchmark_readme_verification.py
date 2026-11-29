@@ -47,7 +47,7 @@ def test_readme_exists_and_contains_benchmark_table() -> None:
 
     # Issue #29 requirements:
     assert "Interactive Demonstration Walkthrough" in content or "Demo Walkthrough" in content
-    assert "docs/assets/demo-preview.svg" in content
+    assert "docs/assets/codoc-logo.png" in content
     assert "docs/DEMO_STORYBOARD.md" in content
     assert "docs/RELEASE_CHECKLIST.md" in content
 
